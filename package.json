@@ -19,7 +19,7 @@
   "license": "MIT",
   "devDependencies": {
     "@zachleat/noop": "^1.0.7",
-    "ava": "^6.4.1",
+    "ava": "^8.6.0",
     "cross-env": "^7.0.3"
   },
   "dependencies": {
