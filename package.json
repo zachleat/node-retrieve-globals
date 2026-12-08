@@ -18,13 +18,13 @@
   "author": "Zach Leatherman (https://zachleat.com/)",
   "license": "MIT",
   "devDependencies": {
-    "@zachleat/noop": "^1.0.4",
-    "ava": "^6.2.0",
+    "@zachleat/noop": "^1.0.7",
+    "ava": "^6.4.1",
     "cross-env": "^7.0.3"
   },
   "dependencies": {
-    "acorn": "^8.14.1",
-    "acorn-walk": "^8.3.4",
-    "esm-import-transformer": "^3.0.3"
+    "acorn": "^8.19.0",
+    "acorn-walk": "^8.3.5",
+    "esm-import-transformer": "^3.0.5"
   }
 }
