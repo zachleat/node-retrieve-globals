@@ -9,7 +9,7 @@
     "util/"
   ],
   "scripts": {
-    "test": "npx ava && cross-env NODE_OPTIONS='--experimental-vm-modules' npx ava"
+    "test": "node --test test/test.js && cross-env NODE_OPTIONS='--experimental-vm-modules' node --test test/test.js"
   },
   "repository": {
     "type": "git",
@@ -19,7 +19,6 @@
   "license": "MIT",
   "devDependencies": {
     "@zachleat/noop": "^1.0.7",
-    "ava": "^6.4.1",
     "cross-env": "^7.0.3"
   },
   "dependencies": {
