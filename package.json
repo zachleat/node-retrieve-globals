@@ -4,6 +4,10 @@
   "description": "Execute a string of JavaScript using Node.js and return the global variable values and functions.",
   "type": "module",
   "main": "retrieveGlobals.js",
+  "files": [
+    "retrieveGlobals.js",
+    "util/"
+  ],
   "scripts": {
     "test": "npx ava && cross-env NODE_OPTIONS='--experimental-vm-modules' npx ava"
   },
@@ -11,11 +15,7 @@
     "type": "git",
     "url": "git+https://github.com/zachleat/node-retrieve-globals.git"
   },
-  "author": {
-    "name": "Zach Leatherman",
-    "email": "zachleatherman@gmail.com",
-    "url": "https://zachleat.com/"
-  },
+  "author": "Zach Leatherman (https://zachleat.com/)",
   "license": "MIT",
   "devDependencies": {
     "@zachleat/noop": "^1.0.4",

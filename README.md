@@ -1,5 +1,8 @@
 # node-retrieve-globals
 
+> [!IMPORTANT]
+> This project is superseded by: [`import-module-string`](https://github.com/zachleat/import-module-string).
+
 Execute a string of JavaScript using Node.js and return the global variable values and functions.
 
 * Supported on Node.js 16 and newer.
