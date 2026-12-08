@@ -9,7 +9,7 @@
     "util/"
   ],
   "scripts": {
-    "test": "node --test test/test.js && cross-env NODE_OPTIONS='--experimental-vm-modules' node --test test/test.js"
+    "test": "node --test test/test.js && node --experimental-vm-modules --test test/test.js"
   },
   "repository": {
     "type": "git",
@@ -17,13 +17,15 @@
   },
   "author": "Zach Leatherman (https://zachleat.com/)",
   "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
   "devDependencies": {
-    "@zachleat/noop": "^1.0.7",
-    "cross-env": "^7.0.3"
+    "@zachleat/noop": "^1.0.7"
   },
   "dependencies": {
     "acorn": "^8.19.0",
     "acorn-walk": "^8.3.5",
-    "esm-import-transformer": "^3.0.5"
+    "esm-import-transformer": "^4.0.0"
   }
 }

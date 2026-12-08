@@ -46,7 +46,6 @@ class RetrieveGlobals {
 		this.setCreateContextOptions();
 
 		// transform `import ___ from ___` to `const ___ = await import(___)` to emulate *some* import syntax.
-		// Doesn’t currently work with aliases (mod as name) or namespaced imports (* as name).
 		if(this.options.transformEsmImports) {
 			this.code = this.transformer.transformToDynamicImport();
 		} else {
